@@ -1,0 +1,292 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:black;
+    justify-content:center ;
+}
+
+nav{
+    display: flex;
+    top: 0%;
+    height: 80px;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    position:fixed;
+    background-color: black;
+    color: white;
+    border-bottom: 1px solid rgb(206, 190, 190);
+}
+.logo{
+    font-size: 20px;
+    font-weight: 300;
+    color: aliceblue;
+}
+span{
+    color: aqua;
+}
+ul{
+    display: flex;
+    color: white;
+    gap:2vw;
+    padding-top: 5px;
+}
+
+ul li{
+    list-style: none;
+}
+
+ul a{
+    text-decoration: none;
+    margin-inline: 20px;
+    color: white;
+    font-size: 20px;
+}
+ul a:hover{
+    background-color: aqua;
+    color: black;
+    padding: 15px;
+    border-radius: 3px;
+    transition: 0.2s ease;
+
+}
+.icon{
+    display:none;
+}
+ nav button{
+    background-color: aqua;
+    padding: 10px;
+    border:none;
+    border-radius: 3px;
+    font-size: 15px;
+    color: black;
+ }
+ nav button:hover{
+    border:2px solid white;
+    background-color: black;
+    color: aqua;
+ }
+
+ /*main part css*/
+.home{
+     justify-content: center;
+     display: flex;
+     flex-wrap: wrap;
+     margin-top: 111px;
+ }
+
+.home img{
+    width: 660px;
+ }
+.home .hometext{
+    margin-top: 55px;
+
+}
+.hometext h2{
+    font-size: 55px;
+    color: white;
+
+}
+.hometext p{
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+    color: white;
+}
+.hometext button{
+
+    background-color: aqua;
+    padding: 10px;
+    border:none;
+    border-radius: 3px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.hometext button:hover{
+    border:2px solid white;
+    background-color: black;
+    color: aqua;
+ }
+
+ /*program css*/
+ .head h1{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+ }
+.ourprograms{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+ }
+ .ourprograms .card{
+    width: 330px;
+    margin-inline: 22px;
+    margin-top: 20px;
+ }
+ 
+.card img{
+    width: 100%;
+}
+ .card img:hover{
+    height:410px;
+    width: 340px;
+    transition: .3s ease;
+}
+.card p{
+    color: white;
+    font-size:2vw;
+    font-weight: 400;
+    text-align: center;
+}
+
+/*css of plan part*/
+.ourplan{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.head{
+    padding: 2vw;
+    text-align: center;
+}
+.ourplan .cards{
+    height: 340px;
+    width: 300px;
+    background-color:rgb(49, 48, 48);
+    text-align: center;
+    padding: 20px;
+    margin-inline: 22px;
+}
+.ourplan .cards:hover{
+    transition: .3s ease;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+.cards i{
+    padding-top: 10px;
+    font-size: 2vw;
+    color: rgb(255, 217, 0);
+}
+.cards h3{
+    color: lightskyblue;
+    padding: 15px;
+ 
+}
+.cards h2{
+    color: aqua;
+}
+
+.cards p{
+    font-weight: 300;
+    color: silver;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.cards button{
+    width: 45%;
+    height: 15%;
+    background-color: aqua;
+    color: black;
+    font-size: 20px;
+    border: none;
+    border-radius: 3px;
+}
+
+/*css of trainer part*/
+
+.ourtrainers{
+    width:990;
+    height:330 ;
+    position:relative;
+    margin:auto;
+    overflow: hidden;
+}
+.crd{
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+.crd img{
+    width:240px ;
+    border-radius:3px ;
+    text-align: center;
+    margin-inline: 20px;
+
+}
+
+
+/*css of contact page*/
+
+.connect{
+    width: 400px;
+    padding: 22px;
+    border-radius:5px ;
+    text-align: center;
+    background-color: rgb(156, 147, 147);
+    margin: auto;
+
+}
+
+.connect input{
+    width:90% ;
+    height:22px ;
+    padding: 11px;
+    border:none ;
+    font-size:18px ;
+    margin-top:22px ;
+
+}
+.connect form button{
+    width: 380px;
+    height:40px ;
+    background-color:blue ;
+    color: white;
+    font-size: 18px;
+    border:none ;
+    margin-top: 10px;
+}
+.connect form button:hover{
+    width: 385px;
+    height:45px ;
+}
+/*css of footer*/
+
+.footer{
+    display:flex ;
+    flex-wrap: wrap;
+    justify-content:space-around ;
+    padding:66px ;
+    margin-top: 66px;
+    background-color: aliceblue;
+    color:black;
+} 
+.text p{
+    margin-top: 13px;
+}
+
+
+@media (max-width:990px) {
+
+    ul{
+        display: none;
+    }
+    .icon{
+        display: block;
+        font-size: 20px;
+    }
+    .home .hometext{
+        padding-left: 22px;
+        margin-left: 10px;
+        text-align: center;
+    }
+
+}
